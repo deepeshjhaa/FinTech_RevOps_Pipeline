@@ -1,0 +1,1036 @@
+customer_id,customer_name,Email_Id,City,acquisition_channel,signup_date
+CUST0001,User_1,user1@gmail.com,mumbai,Instagram_Ads,2026-04-24
+CUST0002,User_2,user2@gmail.com,new delhi,Organic,2025-09-23
+CUST0003,User_3,user3@gmail.com,Delhi,Organic,2026-03-30
+CUST0004,User_4,user4@gmail.com,Delhi,Instagram_Ads,2025-09-20
+CUST0005,User_5,user5@gmail.com,BLR,Instagram_Ads,2026-04-29
+CUST0006,User_6,user6@gmail.com,Delhi,Instagram_Ads,2026-01-16
+CUST0007,User_7,user7@gmail.com,mumbai,Instagram_Ads,2026-05-24
+CUST0008,User_8,user8@gmail.com,Bengaluru,Organic,2025-09-19
+CUST0009,User_9,user9@gmail.com,Bengaluru,Referral,2025-07-18
+CUST0010,User_10,user10@gmail.com,Delhi,Google_Ads,2026-04-06
+CUST0011,User_11,user11@gmail.com,BLR,Organic,2026-03-02
+CUST0012,User_12,user12@gmail.com,Bengaluru,Instagram_Ads,2026-03-10
+CUST0013,User_13,user13@gmail.com,Mumbai,Referral,2026-05-27
+CUST0014,User_14,user14@gmail.com,new delhi,Google_Ads,2025-07-11
+CUST0015,User_15,user15@gmail.com,Bengaluru,Instagram_Ads,2025-10-21
+CUST0016,User_16,user16@gmail.com,mumbai,Organic,2025-12-07
+CUST0017,User_17,user17@gmail.com,,Instagram_Ads,2026-04-08
+CUST0018,User_18,user18@gmail.com,mumbai,Instagram_Ads,2025-08-23
+CUST0019,User_19,user19@gmail.com,Delhi,Instagram_Ads,2026-05-17
+CUST0020,User_20,user20@gmail.com,BLR,Referral,2025-06-17
+CUST0021,User_21,user21@gmail.com,Bengaluru,Instagram_Ads,2025-07-04
+CUST0022,User_22,user22@gmail.com,Noida,Instagram_Ads,2026-05-02
+CUST0023,User_23,user23@gmail.com,,Referral,2025-10-14
+CUST0024,User_24,user24@gmail.com,BLR,Referral,2026-03-27
+CUST0025,User_25,user25@gmail.com,DEL,Google_Ads,2025-09-21
+CUST0026,User_26,user26@gmail.com,new delhi,Instagram_Ads,2025-07-17
+CUST0027,User_27,user27@gmail.com,BLR,Organic,2026-04-18
+CUST0028,User_28,user28@gmail.com,Noida,Referral,2025-12-15
+CUST0029,User_29,user29@gmail.com,Delhi,Organic,2026-03-11
+CUST0030,User_30,user30@gmail.com,mumbai,Referral,2026-05-16
+CUST0031,User_31,user31@gmail.com,DEL,Google_Ads,2025-07-28
+CUST0032,User_32,user32@gmail.com,mumbai,Instagram_Ads,2025-06-02
+CUST0033,User_33,user33@gmail.com,mumbai,Instagram_Ads,2026-02-15
+CUST0034,User_34,user34@gmail.com,DEL,Organic,2025-08-18
+CUST0035,User_35,user35@gmail.com,Delhi,Organic,2026-04-03
+CUST0036,User_36,user36@gmail.com,mumbai,Instagram_Ads,2025-12-03
+CUST0037,User_37,user37@gmail.com,new delhi,Organic,2025-06-30
+CUST0038,User_38,user38@gmail.com,,Instagram_Ads,2026-02-04
+CUST0039,User_39,user39@gmail.com,,Instagram_Ads,2025-08-05
+CUST0040,User_40,user40@gmail.com,BLR,Instagram_Ads,2025-10-14
+CUST0041,User_41,user41@gmail.com,Mumbai,Referral,2026-03-04
+CUST0042,User_42,user42@gmail.com,Bengaluru,Google_Ads,2025-12-22
+CUST0043,User_43,user43@gmail.com,Mumbai,Instagram_Ads,2026-02-20
+CUST0044,User_44,user44@gmail.com,,Instagram_Ads,2025-07-03
+CUST0045,User_45,user45@gmail.com,new delhi,Organic,2026-03-29
+CUST0046,User_46,user46@gmail.com,Delhi,Referral,2025-09-26
+CUST0047,User_47,user47@gmail.com,mumbai,Google_Ads,2025-07-07
+CUST0048,User_48,user48@gmail.com,Noida,Instagram_Ads,2025-09-18
+CUST0049,User_49,user49@gmail.com,Mumbai,Organic,2026-01-29
+CUST0050,User_50,user50@gmail.com,Bengaluru,Google_Ads,2025-07-20
+CUST0051,User_51,user51@gmail.com,Delhi,Organic,2025-12-28
+CUST0052,User_52,user52@gmail.com,Bengaluru,Organic,2025-07-02
+CUST0053,User_53,user53@gmail.com,,Google_Ads,2025-10-06
+CUST0054,User_54,user54@gmail.com,mumbai,Google_Ads,2025-08-11
+CUST0055,User_55,user55@gmail.com,new delhi,Google_Ads,2025-10-06
+CUST0056,User_56,user56@gmail.com,,Organic,2026-03-09
+CUST0057,User_57,user57@gmail.com,Mumbai,Instagram_Ads,2025-07-18
+CUST0058,User_58,user58@gmail.com,Mumbai,Google_Ads,2025-12-26
+CUST0059,User_59,user59@gmail.com,Delhi,Google_Ads,2025-07-01
+CUST0060,User_60,user60@gmail.com,Noida,Referral,2025-10-14
+CUST0061,User_61,user61@gmail.com,,Google_Ads,2026-01-03
+CUST0062,User_62,user62@gmail.com,Mumbai,Organic,2025-08-19
+CUST0063,User_63,user63@gmail.com,Delhi,Referral,2026-03-24
+CUST0064,User_64,user64@gmail.com,Noida,Instagram_Ads,2025-06-30
+CUST0065,User_65,user65@gmail.com,new delhi,Instagram_Ads,2025-06-30
+CUST0066,User_66,user66@gmail.com,Mumbai,Google_Ads,2025-07-06
+CUST0067,User_67,user67@gmail.com,Mumbai,Organic,2025-08-01
+CUST0068,User_68,user68@gmail.com,,Referral,2026-04-14
+CUST0069,User_69,user69@gmail.com,Bengaluru,Instagram_Ads,2025-10-12
+CUST0070,User_70,user70@gmail.com,mumbai,Google_Ads,2025-10-14
+CUST0071,User_71,user71@gmail.com,new delhi,Organic,2025-11-09
+CUST0072,User_72,user72@gmail.com,new delhi,Organic,2026-01-21
+CUST0073,User_73,user73@gmail.com,mumbai,Instagram_Ads,2026-03-03
+CUST0074,User_74,user74@gmail.com,Mumbai,Referral,2025-11-26
+CUST0075,User_75,user75@gmail.com,,Referral,2025-10-24
+CUST0076,User_76,user76@gmail.com,,Organic,2026-04-10
+CUST0077,User_77,user77@gmail.com,mumbai,Organic,2026-05-08
+CUST0078,User_78,user78@gmail.com,new delhi,Instagram_Ads,2025-08-08
+CUST0079,User_79,user79@gmail.com,Mumbai,Referral,2025-10-18
+CUST0080,User_80,user80@gmail.com,mumbai,Google_Ads,2025-09-13
+CUST0081,User_81,user81@gmail.com,Delhi,Organic,2025-10-07
+CUST0082,User_82,user82@gmail.com,mumbai,Organic,2026-04-21
+CUST0083,User_83,user83@gmail.com,DEL,Referral,2025-06-02
+CUST0084,User_84,user84@gmail.com,,Google_Ads,2025-08-22
+CUST0085,User_85,,new delhi,Instagram_Ads,2026-03-15
+CUST0086,User_86,,Bengaluru,Instagram_Ads,2026-03-07
+CUST0087,User_87,user87@gmail.com,mumbai,Referral,2026-01-07
+CUST0088,User_88,user88@gmail.com,Mumbai,Instagram_Ads,2025-06-21
+CUST0089,User_89,user89@gmail.com,,Google_Ads,2026-05-08
+CUST0090,User_90,user90@gmail.com,Mumbai,Instagram_Ads,2026-04-14
+CUST0091,User_91,user91@gmail.com,Delhi,Instagram_Ads,2025-08-30
+CUST0092,User_92,user92@gmail.com,BLR,Instagram_Ads,2025-11-18
+CUST0093,User_93,user93@gmail.com,new delhi,Google_Ads,2025-10-15
+CUST0094,User_94,user94@gmail.com,Mumbai,Instagram_Ads,2025-06-20
+CUST0095,User_95,user95@gmail.com,Mumbai,Instagram_Ads,2026-01-22
+CUST0096,User_96,user96@gmail.com,BLR,Referral,2025-06-13
+CUST0097,User_97,user97@gmail.com,mumbai,Referral,2025-10-21
+CUST0098,User_98,user98@gmail.com,,Referral,2026-04-25
+CUST0099,User_99,user99@gmail.com,mumbai,Instagram_Ads,2025-06-15
+CUST0100,User_100,user100@gmail.com,mumbai,Organic,2026-03-25
+CUST0101,User_101,user101@gmail.com,Bengaluru,Referral,2025-07-26
+CUST0102,User_102,user102@gmail.com,,Organic,2026-01-10
+CUST0103,User_103,user103@gmail.com,Mumbai,Referral,2025-12-15
+CUST0104,User_104,user104@gmail.com,Delhi,Instagram_Ads,2025-06-23
+CUST0105,User_105,user105@gmail.com,Bengaluru,Referral,2025-12-04
+CUST0106,User_106,user106@gmail.com,mumbai,Referral,2026-05-06
+CUST0107,User_107,user107@gmail.com,BLR,Referral,2026-05-08
+CUST0108,User_108,user108@gmail.com,BLR,Google_Ads,2026-03-11
+CUST0109,User_109,user109@gmail.com,DEL,Referral,2026-05-13
+CUST0110,User_110,user110@gmail.com,Delhi,Referral,2025-12-25
+CUST0111,User_111,user111@gmail.com,Bengaluru,Google_Ads,2025-10-25
+CUST0112,User_112,user112@gmail.com,Mumbai,Google_Ads,2026-01-13
+CUST0113,User_113,user113@gmail.com,mumbai,Referral,2025-08-26
+CUST0114,User_114,user114@gmail.com,Mumbai,Referral,2025-07-18
+CUST0115,User_115,user115@gmail.com,DEL,Organic,2025-09-24
+CUST0116,User_116,user116@gmail.com,Noida,Organic,2025-06-24
+CUST0117,User_117,user117@gmail.com,Mumbai,Google_Ads,2026-01-20
+CUST0118,User_118,user118@gmail.com,DEL,Organic,2026-02-09
+CUST0119,User_119,user119@gmail.com,Mumbai,Instagram_Ads,2025-07-25
+CUST0120,User_120,user120@gmail.com,Delhi,Instagram_Ads,2026-05-23
+CUST0121,User_121,user121@gmail.com,Noida,Referral,2025-08-02
+CUST0122,User_122,user122@gmail.com,,Google_Ads,2026-01-13
+CUST0123,User_123,user123@gmail.com,DEL,Google_Ads,2026-03-08
+CUST0124,User_124,user124@gmail.com,Mumbai,Referral,2026-01-17
+CUST0125,User_125,user125@gmail.com,Mumbai,Referral,2026-02-22
+CUST0126,User_126,user126@gmail.com,mumbai,Instagram_Ads,2026-01-12
+CUST0127,User_127,user127@gmail.com,,Organic,2025-10-18
+CUST0128,User_128,user128@gmail.com,BLR,Instagram_Ads,2025-08-10
+CUST0129,User_129,user129@gmail.com,BLR,Referral,2025-09-18
+CUST0130,User_130,user130@gmail.com,Delhi,Instagram_Ads,2026-03-05
+CUST0131,User_131,user131@gmail.com,Delhi,Google_Ads,2026-01-02
+CUST0132,User_132,,Bengaluru,Referral,2026-01-31
+CUST0133,User_133,user133@gmail.com,BLR,Instagram_Ads,2025-12-17
+CUST0134,User_134,user134@gmail.com,BLR,Google_Ads,2026-02-05
+CUST0135,User_135,user135@gmail.com,BLR,Instagram_Ads,2025-06-15
+CUST0136,User_136,user136@gmail.com,,Organic,2026-01-26
+CUST0137,User_137,user137@gmail.com,Delhi,Organic,2025-12-19
+CUST0138,User_138,user138@gmail.com,Noida,Instagram_Ads,2026-04-26
+CUST0139,User_139,user139@gmail.com,Bengaluru,Instagram_Ads,2025-06-26
+CUST0140,User_140,user140@gmail.com,BLR,Referral,2026-01-19
+CUST0141,User_141,user141@gmail.com,new delhi,Google_Ads,2026-01-02
+CUST0142,User_142,user142@gmail.com,Delhi,Referral,2025-06-10
+CUST0143,User_143,user143@gmail.com,Delhi,Organic,2025-09-23
+CUST0144,User_144,user144@gmail.com,Delhi,Instagram_Ads,2025-10-05
+CUST0145,User_145,user145@gmail.com,new delhi,Instagram_Ads,2025-10-01
+CUST0146,User_146,user146@gmail.com,Bengaluru,Instagram_Ads,2026-01-25
+CUST0147,User_147,user147@gmail.com,new delhi,Instagram_Ads,2026-04-07
+CUST0148,User_148,user148@gmail.com,Delhi,Referral,2025-11-07
+CUST0149,User_149,user149@gmail.com,BLR,Google_Ads,2026-03-22
+CUST0150,User_150,user150@gmail.com,Mumbai,Organic,2025-09-10
+CUST0151,User_151,user151@gmail.com,new delhi,Organic,2026-05-23
+CUST0152,User_152,user152@gmail.com,Bengaluru,Organic,2025-11-25
+CUST0153,User_153,user153@gmail.com,Delhi,Google_Ads,2026-02-15
+CUST0154,User_154,user154@gmail.com,Bengaluru,Google_Ads,2026-02-06
+CUST0155,User_155,user155@gmail.com,,Referral,2025-08-18
+CUST0156,User_156,user156@gmail.com,,Google_Ads,2026-04-12
+CUST0157,User_157,user157@gmail.com,mumbai,Referral,2026-01-25
+CUST0158,User_158,user158@gmail.com,new delhi,Referral,2025-10-04
+CUST0159,User_159,user159@gmail.com,Noida,Google_Ads,2026-01-17
+CUST0160,User_160,,Bengaluru,Instagram_Ads,2025-11-20
+CUST0161,User_161,user161@gmail.com,mumbai,Referral,2026-02-05
+CUST0162,User_162,user162@gmail.com,mumbai,Organic,2025-10-22
+CUST0163,User_163,user163@gmail.com,new delhi,Instagram_Ads,2026-02-20
+CUST0164,User_164,user164@gmail.com,Mumbai,Google_Ads,2025-12-26
+CUST0165,User_165,user165@gmail.com,Noida,Organic,2026-04-27
+CUST0166,User_166,user166@gmail.com,BLR,Instagram_Ads,2025-07-18
+CUST0167,User_167,user167@gmail.com,Bengaluru,Google_Ads,2025-11-04
+CUST0168,User_168,user168@gmail.com,BLR,Referral,2026-03-11
+CUST0169,User_169,user169@gmail.com,mumbai,Referral,2025-11-28
+CUST0170,User_170,user170@gmail.com,Mumbai,Referral,2025-10-07
+CUST0171,User_171,user171@gmail.com,DEL,Instagram_Ads,2025-08-01
+CUST0172,User_172,user172@gmail.com,mumbai,Referral,2025-09-19
+CUST0173,User_173,user173@gmail.com,mumbai,Instagram_Ads,2025-07-22
+CUST0174,User_174,user174@gmail.com,Delhi,Instagram_Ads,2025-12-02
+CUST0175,User_175,user175@gmail.com,Delhi,Referral,2025-10-19
+CUST0176,User_176,user176@gmail.com,Noida,Organic,2026-05-24
+CUST0177,User_177,user177@gmail.com,Noida,Google_Ads,2025-06-07
+CUST0178,User_178,user178@gmail.com,Delhi,Referral,2026-01-12
+CUST0179,User_179,user179@gmail.com,new delhi,Google_Ads,2026-01-31
+CUST0180,User_180,user180@gmail.com,Delhi,Instagram_Ads,2026-02-07
+CUST0181,User_181,user181@gmail.com,mumbai,Organic,2025-08-16
+CUST0182,User_182,user182@gmail.com,BLR,Instagram_Ads,2025-10-06
+CUST0183,User_183,user183@gmail.com,Noida,Referral,2026-02-23
+CUST0184,User_184,user184@gmail.com,mumbai,Organic,2026-03-29
+CUST0185,User_185,user185@gmail.com,new delhi,Instagram_Ads,2026-04-09
+CUST0186,User_186,user186@gmail.com,new delhi,Instagram_Ads,2026-04-17
+CUST0187,User_187,user187@gmail.com,new delhi,Instagram_Ads,2025-10-01
+CUST0188,User_188,user188@gmail.com,Noida,Referral,2025-06-02
+CUST0189,User_189,user189@gmail.com,mumbai,Google_Ads,2025-06-17
+CUST0190,User_190,user190@gmail.com,mumbai,Instagram_Ads,2025-07-07
+CUST0191,User_191,user191@gmail.com,Mumbai,Instagram_Ads,2026-01-04
+CUST0192,User_192,user192@gmail.com,new delhi,Organic,2025-10-15
+CUST0193,User_193,user193@gmail.com,mumbai,Google_Ads,2025-08-24
+CUST0194,User_194,user194@gmail.com,mumbai,Google_Ads,2025-08-03
+CUST0195,User_195,user195@gmail.com,Noida,Google_Ads,2025-10-18
+CUST0196,User_196,user196@gmail.com,BLR,Referral,2025-07-12
+CUST0197,User_197,user197@gmail.com,new delhi,Instagram_Ads,2026-04-06
+CUST0198,User_198,user198@gmail.com,Delhi,Referral,2026-05-12
+CUST0199,User_199,user199@gmail.com,DEL,Google_Ads,2026-03-23
+CUST0200,User_200,user200@gmail.com,mumbai,Instagram_Ads,2026-02-21
+CUST0201,User_201,user201@gmail.com,Noida,Organic,2026-03-27
+CUST0202,User_202,user202@gmail.com,Bengaluru,Referral,2026-01-27
+CUST0203,User_203,user203@gmail.com,DEL,Referral,2026-05-10
+CUST0204,User_204,user204@gmail.com,mumbai,Google_Ads,2025-12-28
+CUST0205,User_205,,new delhi,Referral,2026-03-09
+CUST0206,User_206,user206@gmail.com,BLR,Organic,2025-10-08
+CUST0207,User_207,user207@gmail.com,Noida,Google_Ads,2026-05-03
+CUST0208,User_208,user208@gmail.com,Bengaluru,Google_Ads,2025-06-28
+CUST0209,User_209,user209@gmail.com,Delhi,Instagram_Ads,2026-04-17
+CUST0210,User_210,user210@gmail.com,mumbai,Google_Ads,2025-10-15
+CUST0211,User_211,user211@gmail.com,Delhi,Instagram_Ads,2026-05-24
+CUST0212,User_212,user212@gmail.com,Delhi,Google_Ads,2025-08-21
+CUST0213,User_213,user213@gmail.com,new delhi,Google_Ads,2025-07-18
+CUST0214,User_214,user214@gmail.com,DEL,Google_Ads,2025-07-31
+CUST0215,User_215,user215@gmail.com,mumbai,Google_Ads,2025-10-28
+CUST0216,User_216,user216@gmail.com,Mumbai,Google_Ads,2026-02-03
+CUST0217,User_217,user217@gmail.com,Mumbai,Instagram_Ads,2026-03-10
+CUST0218,User_218,user218@gmail.com,BLR,Referral,2025-07-06
+CUST0219,User_219,user219@gmail.com,Delhi,Referral,2026-02-15
+CUST0220,User_220,user220@gmail.com,Noida,Instagram_Ads,2025-10-31
+CUST0221,User_221,user221@gmail.com,Bengaluru,Referral,2026-01-15
+CUST0222,User_222,user222@gmail.com,BLR,Google_Ads,2026-03-10
+CUST0223,User_223,user223@gmail.com,Mumbai,Google_Ads,2025-11-12
+CUST0224,User_224,user224@gmail.com,BLR,Organic,2025-09-28
+CUST0225,User_225,user225@gmail.com,BLR,Google_Ads,2025-11-10
+CUST0226,User_226,user226@gmail.com,DEL,Google_Ads,2026-05-06
+CUST0227,User_227,user227@gmail.com,Bengaluru,Organic,2025-06-19
+CUST0228,User_228,user228@gmail.com,Noida,Organic,2026-01-12
+CUST0229,User_229,user229@gmail.com,DEL,Organic,2025-08-13
+CUST0230,User_230,user230@gmail.com,mumbai,Referral,2026-01-27
+CUST0231,User_231,user231@gmail.com,new delhi,Referral,2026-04-16
+CUST0232,User_232,user232@gmail.com,BLR,Referral,2026-05-12
+CUST0233,User_233,user233@gmail.com,Noida,Organic,2026-04-17
+CUST0234,User_234,user234@gmail.com,mumbai,Instagram_Ads,2026-04-13
+CUST0235,User_235,user235@gmail.com,new delhi,Organic,2025-07-17
+CUST0236,User_236,user236@gmail.com,mumbai,Organic,2026-01-14
+CUST0237,User_237,user237@gmail.com,Delhi,Referral,2025-06-24
+CUST0238,User_238,user238@gmail.com,DEL,Instagram_Ads,2025-12-01
+CUST0239,User_239,user239@gmail.com,DEL,Instagram_Ads,2026-02-27
+CUST0240,User_240,user240@gmail.com,BLR,Instagram_Ads,2025-08-29
+CUST0241,User_241,user241@gmail.com,DEL,Instagram_Ads,2026-02-10
+CUST0242,User_242,user242@gmail.com,Noida,Referral,2026-01-23
+CUST0243,User_243,,Noida,Referral,2026-05-08
+CUST0244,User_244,user244@gmail.com,new delhi,Google_Ads,2026-05-13
+CUST0245,User_245,user245@gmail.com,mumbai,Google_Ads,2025-11-24
+CUST0246,User_246,user246@gmail.com,mumbai,Instagram_Ads,2026-05-20
+CUST0247,User_247,user247@gmail.com,new delhi,Instagram_Ads,2025-12-14
+CUST0248,User_248,user248@gmail.com,mumbai,Referral,2025-12-13
+CUST0249,User_249,user249@gmail.com,BLR,Referral,2025-06-12
+CUST0250,User_250,user250@gmail.com,Delhi,Google_Ads,2025-06-05
+CUST0251,User_251,user251@gmail.com,Mumbai,Referral,2025-10-25
+CUST0252,User_252,user252@gmail.com,mumbai,Instagram_Ads,2025-09-21
+CUST0253,User_253,user253@gmail.com,Delhi,Referral,2026-04-18
+CUST0254,User_254,,Bengaluru,Instagram_Ads,2026-01-12
+CUST0255,User_255,user255@gmail.com,Bengaluru,Google_Ads,2025-07-17
+CUST0256,User_256,user256@gmail.com,,Referral,2025-08-29
+CUST0257,User_257,user257@gmail.com,mumbai,Instagram_Ads,2026-02-27
+CUST0258,User_258,user258@gmail.com,Noida,Referral,2025-10-10
+CUST0259,User_259,user259@gmail.com,Noida,Organic,2025-11-21
+CUST0260,User_260,user260@gmail.com,Mumbai,Google_Ads,2025-08-12
+CUST0261,User_261,user261@gmail.com,BLR,Organic,2026-03-13
+CUST0262,User_262,user262@gmail.com,Noida,Referral,2025-10-14
+CUST0263,User_263,user263@gmail.com,mumbai,Google_Ads,2026-05-11
+CUST0264,User_264,user264@gmail.com,new delhi,Instagram_Ads,2026-04-23
+CUST0265,User_265,,,Referral,2026-01-28
+CUST0266,User_266,user266@gmail.com,new delhi,Google_Ads,2026-04-09
+CUST0267,User_267,user267@gmail.com,BLR,Organic,2026-05-25
+CUST0268,User_268,user268@gmail.com,Delhi,Referral,2025-08-11
+CUST0269,User_269,user269@gmail.com,Mumbai,Instagram_Ads,2026-02-08
+CUST0270,User_270,user270@gmail.com,,Google_Ads,2025-12-16
+CUST0271,User_271,user271@gmail.com,DEL,Google_Ads,2026-03-28
+CUST0272,User_272,user272@gmail.com,Noida,Google_Ads,2026-05-02
+CUST0273,User_273,,Bengaluru,Instagram_Ads,2025-10-22
+CUST0274,User_274,user274@gmail.com,Mumbai,Referral,2026-01-14
+CUST0275,User_275,user275@gmail.com,Bengaluru,Referral,2025-07-21
+CUST0276,User_276,user276@gmail.com,Mumbai,Organic,2025-07-02
+CUST0277,User_277,user277@gmail.com,Mumbai,Organic,2026-01-19
+CUST0278,User_278,user278@gmail.com,Mumbai,Instagram_Ads,2025-06-26
+CUST0279,User_279,user279@gmail.com,,Instagram_Ads,2026-03-17
+CUST0280,User_280,user280@gmail.com,Mumbai,Referral,2026-03-28
+CUST0281,User_281,user281@gmail.com,Delhi,Referral,2025-08-15
+CUST0282,User_282,user282@gmail.com,,Referral,2025-08-14
+CUST0283,User_283,user283@gmail.com,Delhi,Instagram_Ads,2025-08-29
+CUST0284,User_284,user284@gmail.com,Mumbai,Referral,2025-06-08
+CUST0285,User_285,user285@gmail.com,Delhi,Instagram_Ads,2025-06-09
+CUST0286,User_286,user286@gmail.com,new delhi,Google_Ads,2026-01-02
+CUST0287,User_287,user287@gmail.com,,Organic,2026-01-16
+CUST0288,User_288,user288@gmail.com,Delhi,Referral,2026-01-18
+CUST0289,User_289,user289@gmail.com,Delhi,Organic,2026-01-21
+CUST0290,User_290,user290@gmail.com,BLR,Organic,2026-02-01
+CUST0291,User_291,user291@gmail.com,Noida,Organic,2026-02-07
+CUST0292,User_292,user292@gmail.com,DEL,Organic,2025-07-12
+CUST0293,User_293,user293@gmail.com,,Referral,2025-08-04
+CUST0294,User_294,user294@gmail.com,,Referral,2025-12-13
+CUST0295,User_295,user295@gmail.com,BLR,Organic,2026-01-19
+CUST0296,User_296,user296@gmail.com,,Instagram_Ads,2026-05-26
+CUST0297,User_297,user297@gmail.com,Mumbai,Google_Ads,2026-01-07
+CUST0298,User_298,user298@gmail.com,BLR,Google_Ads,2025-11-21
+CUST0299,User_299,user299@gmail.com,Bengaluru,Referral,2025-07-19
+CUST0300,User_300,user300@gmail.com,Noida,Organic,2025-12-09
+CUST0301,User_301,user301@gmail.com,new delhi,Google_Ads,2025-07-17
+CUST0302,User_302,user302@gmail.com,Bengaluru,Instagram_Ads,2025-07-20
+CUST0303,User_303,user303@gmail.com,,Referral,2026-03-12
+CUST0304,User_304,user304@gmail.com,Bengaluru,Google_Ads,2026-05-10
+CUST0305,User_305,user305@gmail.com,mumbai,Referral,2025-06-27
+CUST0306,User_306,user306@gmail.com,Mumbai,Instagram_Ads,2025-07-24
+CUST0307,User_307,user307@gmail.com,new delhi,Referral,2026-05-03
+CUST0308,User_308,user308@gmail.com,mumbai,Instagram_Ads,2026-03-12
+CUST0309,User_309,user309@gmail.com,,Organic,2026-01-06
+CUST0310,User_310,user310@gmail.com,mumbai,Organic,2026-04-08
+CUST0311,User_311,user311@gmail.com,mumbai,Referral,2025-09-01
+CUST0312,User_312,,DEL,Google_Ads,2025-11-27
+CUST0313,User_313,user313@gmail.com,Delhi,Organic,2025-07-06
+CUST0314,User_314,user314@gmail.com,BLR,Google_Ads,2026-02-27
+CUST0315,User_315,user315@gmail.com,mumbai,Referral,2025-11-22
+CUST0316,User_316,user316@gmail.com,Delhi,Instagram_Ads,2026-03-18
+CUST0317,User_317,user317@gmail.com,Delhi,Organic,2025-08-20
+CUST0318,User_318,user318@gmail.com,BLR,Google_Ads,2025-10-18
+CUST0319,User_319,user319@gmail.com,mumbai,Instagram_Ads,2026-04-07
+CUST0320,User_320,user320@gmail.com,BLR,Organic,2026-02-18
+CUST0321,User_321,user321@gmail.com,Noida,Referral,2025-10-24
+CUST0322,User_322,user322@gmail.com,Delhi,Organic,2025-06-24
+CUST0323,User_323,user323@gmail.com,Mumbai,Instagram_Ads,2025-09-13
+CUST0324,User_324,user324@gmail.com,new delhi,Organic,2025-10-09
+CUST0325,User_325,user325@gmail.com,DEL,Instagram_Ads,2026-02-10
+CUST0326,User_326,user326@gmail.com,Mumbai,Referral,2025-12-12
+CUST0327,User_327,user327@gmail.com,Delhi,Google_Ads,2025-07-07
+CUST0328,User_328,user328@gmail.com,new delhi,Referral,2025-06-10
+CUST0329,User_329,user329@gmail.com,BLR,Google_Ads,2026-03-22
+CUST0330,User_330,user330@gmail.com,Delhi,Referral,2025-10-27
+CUST0331,User_331,user331@gmail.com,Noida,Referral,2025-08-27
+CUST0332,User_332,user332@gmail.com,new delhi,Instagram_Ads,2025-07-16
+CUST0333,User_333,user333@gmail.com,,Organic,2026-01-10
+CUST0334,User_334,user334@gmail.com,Bengaluru,Instagram_Ads,2025-12-20
+CUST0335,User_335,user335@gmail.com,new delhi,Organic,2025-11-18
+CUST0336,User_336,user336@gmail.com,Bengaluru,Referral,2026-02-27
+CUST0337,User_337,user337@gmail.com,Mumbai,Organic,2026-04-27
+CUST0338,User_338,user338@gmail.com,DEL,Instagram_Ads,2025-08-14
+CUST0339,User_339,user339@gmail.com,Noida,Google_Ads,2026-05-02
+CUST0340,User_340,user340@gmail.com,Noida,Referral,2026-03-16
+CUST0341,User_341,user341@gmail.com,Noida,Organic,2026-04-18
+CUST0342,User_342,user342@gmail.com,mumbai,Referral,2026-01-27
+CUST0343,User_343,user343@gmail.com,,Organic,2026-03-30
+CUST0344,User_344,user344@gmail.com,Delhi,Organic,2025-11-06
+CUST0345,User_345,user345@gmail.com,new delhi,Organic,2025-12-06
+CUST0346,User_346,user346@gmail.com,BLR,Google_Ads,2026-04-11
+CUST0347,User_347,user347@gmail.com,Delhi,Google_Ads,2026-03-25
+CUST0348,User_348,user348@gmail.com,Bengaluru,Google_Ads,2026-03-20
+CUST0349,User_349,user349@gmail.com,Delhi,Google_Ads,2026-02-12
+CUST0350,User_350,user350@gmail.com,Bengaluru,Organic,2025-07-23
+CUST0351,User_351,user351@gmail.com,Delhi,Instagram_Ads,2026-02-14
+CUST0352,User_352,user352@gmail.com,,Instagram_Ads,2026-01-11
+CUST0353,User_353,user353@gmail.com,mumbai,Google_Ads,2025-12-04
+CUST0354,User_354,user354@gmail.com,Delhi,Referral,2025-12-27
+CUST0355,User_355,user355@gmail.com,,Google_Ads,2025-07-04
+CUST0356,User_356,user356@gmail.com,DEL,Referral,2025-10-24
+CUST0357,User_357,user357@gmail.com,DEL,Referral,2025-07-12
+CUST0358,User_358,user358@gmail.com,BLR,Instagram_Ads,2025-11-06
+CUST0359,User_359,user359@gmail.com,new delhi,Referral,2026-04-01
+CUST0360,User_360,user360@gmail.com,Bengaluru,Instagram_Ads,2026-03-14
+CUST0361,User_361,user361@gmail.com,,Organic,2026-05-10
+CUST0362,User_362,user362@gmail.com,,Referral,2026-04-27
+CUST0363,User_363,user363@gmail.com,DEL,Instagram_Ads,2025-06-10
+CUST0364,User_364,user364@gmail.com,Noida,Instagram_Ads,2025-11-22
+CUST0365,User_365,user365@gmail.com,DEL,Organic,2025-09-24
+CUST0366,User_366,user366@gmail.com,new delhi,Organic,2025-10-30
+CUST0367,User_367,user367@gmail.com,DEL,Google_Ads,2026-05-05
+CUST0368,User_368,user368@gmail.com,DEL,Google_Ads,2025-08-18
+CUST0369,User_369,user369@gmail.com,Mumbai,Google_Ads,2025-06-23
+CUST0370,User_370,user370@gmail.com,Noida,Instagram_Ads,2026-04-09
+CUST0371,User_371,user371@gmail.com,Noida,Instagram_Ads,2026-03-01
+CUST0372,User_372,user372@gmail.com,Noida,Google_Ads,2025-12-06
+CUST0373,User_373,user373@gmail.com,,Google_Ads,2025-10-23
+CUST0374,User_374,user374@gmail.com,DEL,Referral,2025-08-22
+CUST0375,User_375,user375@gmail.com,Bengaluru,Organic,2025-06-27
+CUST0376,User_376,user376@gmail.com,mumbai,Organic,2026-02-20
+CUST0377,User_377,user377@gmail.com,,Instagram_Ads,2025-08-22
+CUST0378,User_378,user378@gmail.com,Mumbai,Google_Ads,2026-01-10
+CUST0379,User_379,user379@gmail.com,BLR,Organic,2025-11-26
+CUST0380,User_380,user380@gmail.com,Mumbai,Google_Ads,2025-12-20
+CUST0381,User_381,user381@gmail.com,Delhi,Referral,2025-07-12
+CUST0382,User_382,user382@gmail.com,Bengaluru,Instagram_Ads,2025-07-21
+CUST0383,User_383,,Noida,Instagram_Ads,2025-08-10
+CUST0384,User_384,user384@gmail.com,Delhi,Organic,2026-01-27
+CUST0385,User_385,user385@gmail.com,DEL,Google_Ads,2025-06-10
+CUST0386,User_386,user386@gmail.com,Mumbai,Referral,2025-07-27
+CUST0387,User_387,user387@gmail.com,BLR,Google_Ads,2025-08-02
+CUST0388,User_388,user388@gmail.com,Noida,Organic,2025-07-03
+CUST0389,User_389,user389@gmail.com,Mumbai,Instagram_Ads,2026-04-20
+CUST0390,User_390,user390@gmail.com,Bengaluru,Instagram_Ads,2025-10-28
+CUST0391,User_391,user391@gmail.com,new delhi,Referral,2026-03-20
+CUST0392,User_392,user392@gmail.com,,Organic,2025-07-05
+CUST0393,User_393,user393@gmail.com,Delhi,Google_Ads,2025-12-17
+CUST0394,User_394,user394@gmail.com,Delhi,Referral,2025-12-09
+CUST0395,User_395,user395@gmail.com,new delhi,Referral,2025-07-05
+CUST0396,User_396,user396@gmail.com,,Referral,2025-08-08
+CUST0397,User_397,user397@gmail.com,Noida,Google_Ads,2026-04-26
+CUST0398,User_398,user398@gmail.com,DEL,Organic,2026-04-20
+CUST0399,User_399,,Mumbai,Organic,2026-01-21
+CUST0400,User_400,user400@gmail.com,Bengaluru,Referral,2025-09-11
+CUST0401,User_401,user401@gmail.com,,Google_Ads,2026-02-19
+CUST0402,User_402,,Mumbai,Referral,2025-10-08
+CUST0403,User_403,user403@gmail.com,Delhi,Referral,2025-11-30
+CUST0404,User_404,user404@gmail.com,Bengaluru,Google_Ads,2025-10-18
+CUST0405,User_405,user405@gmail.com,BLR,Referral,2025-12-22
+CUST0406,User_406,user406@gmail.com,Noida,Referral,2025-09-04
+CUST0407,User_407,user407@gmail.com,new delhi,Google_Ads,2026-02-21
+CUST0408,User_408,user408@gmail.com,DEL,Referral,2025-07-11
+CUST0409,User_409,user409@gmail.com,Bengaluru,Referral,2025-11-12
+CUST0410,User_410,user410@gmail.com,BLR,Instagram_Ads,2025-11-04
+CUST0411,User_411,user411@gmail.com,Noida,Organic,2026-05-20
+CUST0412,User_412,user412@gmail.com,BLR,Referral,2025-11-28
+CUST0413,User_413,user413@gmail.com,Delhi,Organic,2026-04-24
+CUST0414,User_414,user414@gmail.com,Bengaluru,Instagram_Ads,2026-05-10
+CUST0415,User_415,user415@gmail.com,Noida,Organic,2025-06-16
+CUST0416,User_416,user416@gmail.com,Bengaluru,Referral,2025-08-04
+CUST0417,User_417,user417@gmail.com,Delhi,Instagram_Ads,2025-12-14
+CUST0418,User_418,user418@gmail.com,Bengaluru,Referral,2026-05-14
+CUST0419,User_419,user419@gmail.com,DEL,Referral,2026-01-14
+CUST0420,User_420,user420@gmail.com,mumbai,Instagram_Ads,2025-12-21
+CUST0421,User_421,,DEL,Google_Ads,2025-07-29
+CUST0422,User_422,user422@gmail.com,,Organic,2026-02-21
+CUST0423,User_423,user423@gmail.com,Noida,Instagram_Ads,2025-10-13
+CUST0424,User_424,user424@gmail.com,Noida,Instagram_Ads,2026-04-10
+CUST0425,User_425,user425@gmail.com,new delhi,Google_Ads,2025-08-02
+CUST0426,User_426,user426@gmail.com,Noida,Organic,2025-08-28
+CUST0427,User_427,user427@gmail.com,Bengaluru,Referral,2026-05-16
+CUST0428,User_428,user428@gmail.com,mumbai,Referral,2025-07-04
+CUST0429,User_429,user429@gmail.com,DEL,Referral,2025-08-20
+CUST0430,User_430,user430@gmail.com,Mumbai,Instagram_Ads,2026-02-16
+CUST0431,User_431,user431@gmail.com,Delhi,Referral,2025-09-30
+CUST0432,User_432,user432@gmail.com,Noida,Instagram_Ads,2026-03-11
+CUST0433,User_433,user433@gmail.com,new delhi,Referral,2026-04-10
+CUST0434,User_434,user434@gmail.com,Noida,Google_Ads,2025-12-21
+CUST0435,User_435,user435@gmail.com,new delhi,Instagram_Ads,2025-12-27
+CUST0436,User_436,user436@gmail.com,Noida,Google_Ads,2025-11-10
+CUST0437,User_437,user437@gmail.com,DEL,Instagram_Ads,2026-05-15
+CUST0438,User_438,user438@gmail.com,Delhi,Organic,2025-08-06
+CUST0439,User_439,user439@gmail.com,DEL,Instagram_Ads,2026-02-21
+CUST0440,User_440,user440@gmail.com,Mumbai,Referral,2025-11-13
+CUST0441,User_441,user441@gmail.com,new delhi,Referral,2026-02-21
+CUST0442,User_442,user442@gmail.com,,Referral,2025-09-09
+CUST0443,User_443,user443@gmail.com,,Organic,2025-08-04
+CUST0444,User_444,user444@gmail.com,DEL,Instagram_Ads,2026-02-13
+CUST0445,User_445,user445@gmail.com,Bengaluru,Organic,2026-05-04
+CUST0446,User_446,user446@gmail.com,mumbai,Instagram_Ads,2025-06-15
+CUST0447,User_447,user447@gmail.com,Delhi,Google_Ads,2026-03-20
+CUST0448,User_448,user448@gmail.com,mumbai,Google_Ads,2026-04-18
+CUST0449,User_449,user449@gmail.com,BLR,Referral,2025-10-04
+CUST0450,User_450,user450@gmail.com,Delhi,Instagram_Ads,2026-01-19
+CUST0451,User_451,user451@gmail.com,Noida,Instagram_Ads,2026-01-12
+CUST0452,User_452,user452@gmail.com,Bengaluru,Referral,2025-11-22
+CUST0453,User_453,user453@gmail.com,DEL,Referral,2025-11-24
+CUST0454,User_454,user454@gmail.com,Bengaluru,Instagram_Ads,2026-02-19
+CUST0455,User_455,user455@gmail.com,Noida,Instagram_Ads,2026-01-25
+CUST0456,User_456,user456@gmail.com,mumbai,Google_Ads,2025-08-12
+CUST0457,User_457,user457@gmail.com,DEL,Referral,2026-04-12
+CUST0458,User_458,user458@gmail.com,Mumbai,Instagram_Ads,2026-03-23
+CUST0459,User_459,user459@gmail.com,Noida,Google_Ads,2026-02-11
+CUST0460,User_460,user460@gmail.com,new delhi,Google_Ads,2025-11-05
+CUST0461,User_461,user461@gmail.com,Mumbai,Instagram_Ads,2026-02-14
+CUST0462,User_462,user462@gmail.com,Delhi,Referral,2026-03-26
+CUST0463,User_463,user463@gmail.com,Noida,Referral,2026-02-09
+CUST0464,User_464,,new delhi,Google_Ads,2026-03-02
+CUST0465,User_465,user465@gmail.com,Bengaluru,Google_Ads,2025-08-08
+CUST0466,User_466,user466@gmail.com,Delhi,Instagram_Ads,2025-12-05
+CUST0467,User_467,user467@gmail.com,new delhi,Google_Ads,2025-12-03
+CUST0468,User_468,user468@gmail.com,,Referral,2026-02-14
+CUST0469,User_469,user469@gmail.com,new delhi,Instagram_Ads,2026-04-16
+CUST0470,User_470,user470@gmail.com,Bengaluru,Referral,2025-07-20
+CUST0471,User_471,user471@gmail.com,,Google_Ads,2025-08-13
+CUST0472,User_472,user472@gmail.com,Delhi,Instagram_Ads,2026-02-12
+CUST0473,User_473,user473@gmail.com,,Google_Ads,2025-11-18
+CUST0474,User_474,user474@gmail.com,,Instagram_Ads,2025-08-16
+CUST0475,User_475,user475@gmail.com,Bengaluru,Instagram_Ads,2025-11-15
+CUST0476,User_476,user476@gmail.com,mumbai,Referral,2025-12-19
+CUST0477,User_477,user477@gmail.com,,Google_Ads,2026-02-15
+CUST0478,User_478,user478@gmail.com,Delhi,Referral,2026-03-16
+CUST0479,User_479,user479@gmail.com,BLR,Referral,2025-11-17
+CUST0480,User_480,user480@gmail.com,Noida,Referral,2026-05-19
+CUST0481,User_481,user481@gmail.com,Mumbai,Organic,2026-05-02
+CUST0482,User_482,user482@gmail.com,,Google_Ads,2026-03-26
+CUST0483,User_483,user483@gmail.com,Mumbai,Organic,2025-08-15
+CUST0484,User_484,user484@gmail.com,new delhi,Instagram_Ads,2026-03-21
+CUST0485,User_485,user485@gmail.com,BLR,Instagram_Ads,2025-06-10
+CUST0486,User_486,user486@gmail.com,BLR,Google_Ads,2025-12-29
+CUST0487,User_487,user487@gmail.com,,Instagram_Ads,2025-07-02
+CUST0488,User_488,user488@gmail.com,Noida,Google_Ads,2026-03-15
+CUST0489,User_489,user489@gmail.com,Noida,Referral,2025-11-08
+CUST0490,User_490,user490@gmail.com,mumbai,Google_Ads,2026-03-07
+CUST0491,User_491,user491@gmail.com,mumbai,Referral,2025-09-07
+CUST0492,User_492,user492@gmail.com,mumbai,Referral,2025-09-24
+CUST0493,User_493,user493@gmail.com,Noida,Referral,2026-05-27
+CUST0494,User_494,user494@gmail.com,mumbai,Referral,2026-02-01
+CUST0495,User_495,user495@gmail.com,,Google_Ads,2025-08-02
+CUST0496,User_496,user496@gmail.com,DEL,Referral,2025-12-20
+CUST0497,User_497,user497@gmail.com,new delhi,Referral,2025-06-22
+CUST0498,User_498,user498@gmail.com,Noida,Instagram_Ads,2026-01-13
+CUST0499,User_499,user499@gmail.com,mumbai,Referral,2025-09-12
+CUST0500,User_500,user500@gmail.com,Mumbai,Instagram_Ads,2025-08-10
+CUST0501,User_501,user501@gmail.com,,Instagram_Ads,2025-06-26
+CUST0502,User_502,user502@gmail.com,new delhi,Google_Ads,2026-04-23
+CUST0503,User_503,user503@gmail.com,new delhi,Instagram_Ads,2025-11-17
+CUST0504,User_504,user504@gmail.com,DEL,Google_Ads,2025-06-03
+CUST0505,User_505,user505@gmail.com,Noida,Google_Ads,2026-05-01
+CUST0506,User_506,user506@gmail.com,mumbai,Referral,2026-04-30
+CUST0507,User_507,user507@gmail.com,new delhi,Instagram_Ads,2025-10-25
+CUST0508,User_508,user508@gmail.com,Delhi,Instagram_Ads,2026-03-01
+CUST0509,User_509,user509@gmail.com,DEL,Organic,2025-12-31
+CUST0510,User_510,user510@gmail.com,DEL,Referral,2025-12-21
+CUST0511,User_511,,new delhi,Referral,2025-06-20
+CUST0512,User_512,user512@gmail.com,,Google_Ads,2025-10-24
+CUST0513,User_513,user513@gmail.com,Noida,Referral,2025-08-08
+CUST0514,User_514,user514@gmail.com,Bengaluru,Instagram_Ads,2025-09-07
+CUST0515,User_515,user515@gmail.com,DEL,Organic,2026-01-21
+CUST0516,User_516,user516@gmail.com,Mumbai,Instagram_Ads,2025-11-20
+CUST0517,User_517,user517@gmail.com,BLR,Google_Ads,2026-04-09
+CUST0518,User_518,user518@gmail.com,BLR,Organic,2026-02-19
+CUST0519,User_519,user519@gmail.com,Noida,Referral,2025-09-03
+CUST0520,User_520,,BLR,Instagram_Ads,2025-10-06
+CUST0521,User_521,user521@gmail.com,Bengaluru,Referral,2026-01-15
+CUST0522,User_522,user522@gmail.com,Delhi,Referral,2026-03-26
+CUST0523,User_523,user523@gmail.com,Mumbai,Organic,2026-05-01
+CUST0524,User_524,user524@gmail.com,mumbai,Instagram_Ads,2026-05-08
+CUST0525,User_525,user525@gmail.com,mumbai,Organic,2025-12-25
+CUST0526,User_526,user526@gmail.com,mumbai,Referral,2026-04-24
+CUST0527,User_527,user527@gmail.com,DEL,Google_Ads,2026-04-11
+CUST0528,User_528,user528@gmail.com,Bengaluru,Google_Ads,2025-08-18
+CUST0529,User_529,user529@gmail.com,Noida,Instagram_Ads,2026-05-26
+CUST0530,User_530,user530@gmail.com,new delhi,Google_Ads,2025-10-05
+CUST0531,User_531,user531@gmail.com,new delhi,Organic,2026-02-26
+CUST0532,User_532,user532@gmail.com,,Instagram_Ads,2025-07-02
+CUST0533,User_533,user533@gmail.com,DEL,Referral,2026-03-21
+CUST0534,User_534,user534@gmail.com,Mumbai,Google_Ads,2026-02-22
+CUST0535,User_535,user535@gmail.com,Noida,Organic,2025-07-17
+CUST0536,User_536,user536@gmail.com,BLR,Google_Ads,2026-01-19
+CUST0537,User_537,user537@gmail.com,Noida,Referral,2026-03-16
+CUST0538,User_538,user538@gmail.com,Delhi,Instagram_Ads,2025-06-12
+CUST0539,User_539,user539@gmail.com,BLR,Referral,2026-03-24
+CUST0540,User_540,user540@gmail.com,Delhi,Organic,2026-05-25
+CUST0541,User_541,,BLR,Instagram_Ads,2026-01-28
+CUST0542,User_542,user542@gmail.com,BLR,Referral,2025-08-09
+CUST0543,User_543,user543@gmail.com,BLR,Google_Ads,2025-12-13
+CUST0544,User_544,user544@gmail.com,,Instagram_Ads,2025-07-12
+CUST0545,User_545,user545@gmail.com,new delhi,Instagram_Ads,2026-05-01
+CUST0546,User_546,user546@gmail.com,DEL,Instagram_Ads,2026-03-03
+CUST0547,User_547,user547@gmail.com,mumbai,Google_Ads,2025-06-02
+CUST0548,User_548,user548@gmail.com,BLR,Google_Ads,2026-05-11
+CUST0549,User_549,user549@gmail.com,Bengaluru,Instagram_Ads,2025-09-26
+CUST0550,User_550,user550@gmail.com,new delhi,Organic,2025-10-20
+CUST0551,User_551,user551@gmail.com,Delhi,Instagram_Ads,2026-05-05
+CUST0552,User_552,user552@gmail.com,Delhi,Google_Ads,2025-09-14
+CUST0553,User_553,user553@gmail.com,Delhi,Instagram_Ads,2026-04-03
+CUST0554,User_554,user554@gmail.com,Mumbai,Instagram_Ads,2025-06-23
+CUST0555,User_555,user555@gmail.com,mumbai,Instagram_Ads,2025-06-29
+CUST0556,User_556,user556@gmail.com,Bengaluru,Instagram_Ads,2026-03-22
+CUST0557,User_557,user557@gmail.com,,Instagram_Ads,2025-11-02
+CUST0558,User_558,user558@gmail.com,Delhi,Instagram_Ads,2025-12-29
+CUST0559,User_559,user559@gmail.com,,Google_Ads,2026-04-17
+CUST0560,User_560,user560@gmail.com,BLR,Referral,2025-06-25
+CUST0561,User_561,user561@gmail.com,DEL,Referral,2026-05-23
+CUST0562,User_562,user562@gmail.com,,Google_Ads,2025-12-10
+CUST0563,User_563,user563@gmail.com,mumbai,Instagram_Ads,2025-10-02
+CUST0564,User_564,user564@gmail.com,,Google_Ads,2026-01-24
+CUST0565,User_565,user565@gmail.com,DEL,Google_Ads,2025-12-31
+CUST0566,User_566,user566@gmail.com,Bengaluru,Organic,2025-10-03
+CUST0567,User_567,user567@gmail.com,new delhi,Instagram_Ads,2026-01-17
+CUST0568,User_568,user568@gmail.com,Delhi,Organic,2025-06-27
+CUST0569,User_569,user569@gmail.com,,Instagram_Ads,2025-09-05
+CUST0570,User_570,user570@gmail.com,Bengaluru,Referral,2026-02-01
+CUST0571,User_571,user571@gmail.com,Mumbai,Organic,2025-06-08
+CUST0572,User_572,user572@gmail.com,Mumbai,Google_Ads,2026-02-01
+CUST0573,User_573,user573@gmail.com,mumbai,Google_Ads,2025-10-01
+CUST0574,User_574,user574@gmail.com,Bengaluru,Referral,2026-01-25
+CUST0575,User_575,user575@gmail.com,Noida,Google_Ads,2025-10-12
+CUST0576,User_576,user576@gmail.com,Noida,Referral,2025-07-21
+CUST0577,User_577,user577@gmail.com,BLR,Organic,2025-09-13
+CUST0578,User_578,user578@gmail.com,DEL,Organic,2026-03-16
+CUST0579,User_579,user579@gmail.com,BLR,Referral,2025-10-12
+CUST0580,User_580,user580@gmail.com,Mumbai,Google_Ads,2025-08-18
+CUST0581,User_581,user581@gmail.com,Noida,Referral,2026-03-19
+CUST0582,User_582,user582@gmail.com,Noida,Google_Ads,2025-10-10
+CUST0583,User_583,user583@gmail.com,Bengaluru,Instagram_Ads,2026-01-22
+CUST0584,User_584,user584@gmail.com,Noida,Instagram_Ads,2025-08-11
+CUST0585,User_585,user585@gmail.com,Delhi,Organic,2026-03-05
+CUST0586,User_586,user586@gmail.com,Delhi,Organic,2025-07-09
+CUST0587,User_587,user587@gmail.com,Mumbai,Organic,2025-12-29
+CUST0588,User_588,,,Google_Ads,2025-08-17
+CUST0589,User_589,user589@gmail.com,Noida,Google_Ads,2025-12-09
+CUST0590,User_590,,,Google_Ads,2025-06-09
+CUST0591,User_591,,mumbai,Referral,2025-06-07
+CUST0592,User_592,user592@gmail.com,BLR,Instagram_Ads,2025-06-09
+CUST0593,User_593,user593@gmail.com,,Instagram_Ads,2025-07-25
+CUST0594,User_594,user594@gmail.com,,Referral,2025-10-02
+CUST0595,User_595,user595@gmail.com,BLR,Organic,2025-11-29
+CUST0596,User_596,user596@gmail.com,Noida,Instagram_Ads,2025-12-09
+CUST0597,User_597,user597@gmail.com,new delhi,Organic,2026-05-23
+CUST0598,User_598,user598@gmail.com,BLR,Google_Ads,2025-07-18
+CUST0599,User_599,user599@gmail.com,DEL,Organic,2025-06-29
+CUST0600,User_600,user600@gmail.com,Bengaluru,Organic,2026-02-11
+CUST0601,User_601,user601@gmail.com,Mumbai,Instagram_Ads,2026-02-26
+CUST0602,User_602,user602@gmail.com,Noida,Referral,2026-05-21
+CUST0603,User_603,user603@gmail.com,mumbai,Organic,2025-06-24
+CUST0604,User_604,user604@gmail.com,Bengaluru,Organic,2025-08-31
+CUST0605,User_605,user605@gmail.com,BLR,Organic,2025-09-15
+CUST0606,User_606,user606@gmail.com,Mumbai,Google_Ads,2025-11-01
+CUST0607,User_607,user607@gmail.com,Bengaluru,Google_Ads,2026-05-13
+CUST0608,User_608,user608@gmail.com,new delhi,Referral,2025-08-11
+CUST0609,User_609,user609@gmail.com,Mumbai,Organic,2025-06-28
+CUST0610,User_610,user610@gmail.com,BLR,Referral,2025-11-22
+CUST0611,User_611,user611@gmail.com,Noida,Google_Ads,2025-06-16
+CUST0612,User_612,user612@gmail.com,BLR,Google_Ads,2025-09-25
+CUST0613,User_613,user613@gmail.com,BLR,Organic,2025-09-04
+CUST0614,User_614,user614@gmail.com,Mumbai,Organic,2026-04-13
+CUST0615,User_615,user615@gmail.com,BLR,Instagram_Ads,2025-07-13
+CUST0616,User_616,user616@gmail.com,new delhi,Organic,2025-12-17
+CUST0617,User_617,user617@gmail.com,Noida,Referral,2025-06-03
+CUST0618,User_618,user618@gmail.com,new delhi,Instagram_Ads,2025-10-17
+CUST0619,User_619,user619@gmail.com,,Google_Ads,2026-01-07
+CUST0620,User_620,,Bengaluru,Organic,2025-07-23
+CUST0621,User_621,user621@gmail.com,Bengaluru,Google_Ads,2026-04-02
+CUST0622,User_622,user622@gmail.com,BLR,Organic,2025-06-07
+CUST0623,User_623,user623@gmail.com,Mumbai,Instagram_Ads,2026-03-14
+CUST0624,User_624,user624@gmail.com,DEL,Referral,2026-05-17
+CUST0625,User_625,user625@gmail.com,DEL,Organic,2025-11-02
+CUST0626,User_626,user626@gmail.com,BLR,Referral,2025-08-25
+CUST0627,User_627,user627@gmail.com,Bengaluru,Referral,2026-02-03
+CUST0628,User_628,user628@gmail.com,Noida,Instagram_Ads,2025-10-05
+CUST0629,User_629,user629@gmail.com,mumbai,Organic,2026-01-21
+CUST0630,User_630,user630@gmail.com,BLR,Referral,2025-12-20
+CUST0631,User_631,user631@gmail.com,DEL,Referral,2026-01-12
+CUST0632,User_632,user632@gmail.com,Mumbai,Google_Ads,2025-11-12
+CUST0633,User_633,user633@gmail.com,BLR,Referral,2025-11-08
+CUST0634,User_634,user634@gmail.com,Noida,Instagram_Ads,2025-10-28
+CUST0635,User_635,user635@gmail.com,BLR,Referral,2025-11-14
+CUST0636,User_636,user636@gmail.com,Mumbai,Instagram_Ads,2025-07-29
+CUST0637,User_637,user637@gmail.com,Delhi,Google_Ads,2026-05-16
+CUST0638,User_638,user638@gmail.com,mumbai,Organic,2025-09-16
+CUST0639,User_639,user639@gmail.com,DEL,Referral,2025-12-27
+CUST0640,User_640,user640@gmail.com,DEL,Google_Ads,2025-10-02
+CUST0641,User_641,user641@gmail.com,Noida,Google_Ads,2025-12-11
+CUST0642,User_642,user642@gmail.com,BLR,Organic,2026-03-01
+CUST0643,User_643,user643@gmail.com,,Organic,2025-12-02
+CUST0644,User_644,user644@gmail.com,Bengaluru,Instagram_Ads,2025-07-26
+CUST0645,User_645,user645@gmail.com,BLR,Referral,2026-04-28
+CUST0646,User_646,user646@gmail.com,new delhi,Referral,2026-01-07
+CUST0647,User_647,user647@gmail.com,,Instagram_Ads,2025-09-22
+CUST0648,User_648,user648@gmail.com,Noida,Instagram_Ads,2026-01-15
+CUST0649,User_649,user649@gmail.com,Noida,Organic,2025-11-24
+CUST0650,User_650,user650@gmail.com,new delhi,Organic,2025-10-30
+CUST0651,User_651,user651@gmail.com,Bengaluru,Google_Ads,2025-08-12
+CUST0652,User_652,user652@gmail.com,Bengaluru,Google_Ads,2025-09-14
+CUST0653,User_653,user653@gmail.com,Noida,Referral,2025-07-20
+CUST0654,User_654,user654@gmail.com,new delhi,Organic,2025-07-05
+CUST0655,User_655,user655@gmail.com,DEL,Instagram_Ads,2025-11-23
+CUST0656,User_656,user656@gmail.com,DEL,Referral,2026-02-20
+CUST0657,User_657,user657@gmail.com,Noida,Instagram_Ads,2026-03-14
+CUST0658,User_658,user658@gmail.com,DEL,Google_Ads,2025-12-25
+CUST0659,User_659,,Mumbai,Google_Ads,2025-12-20
+CUST0660,User_660,user660@gmail.com,Delhi,Instagram_Ads,2026-03-31
+CUST0661,User_661,user661@gmail.com,new delhi,Organic,2025-09-14
+CUST0662,User_662,user662@gmail.com,Bengaluru,Instagram_Ads,2026-03-02
+CUST0663,User_663,user663@gmail.com,Noida,Referral,2026-01-21
+CUST0664,User_664,user664@gmail.com,BLR,Organic,2026-04-02
+CUST0665,User_665,user665@gmail.com,Noida,Instagram_Ads,2025-11-26
+CUST0666,User_666,user666@gmail.com,mumbai,Organic,2026-05-11
+CUST0667,User_667,user667@gmail.com,new delhi,Instagram_Ads,2026-05-11
+CUST0668,User_668,user668@gmail.com,Bengaluru,Instagram_Ads,2025-11-04
+CUST0669,User_669,user669@gmail.com,DEL,Google_Ads,2026-02-17
+CUST0670,User_670,user670@gmail.com,,Instagram_Ads,2026-01-03
+CUST0671,User_671,user671@gmail.com,mumbai,Instagram_Ads,2026-03-12
+CUST0672,User_672,user672@gmail.com,Noida,Organic,2025-09-04
+CUST0673,User_673,user673@gmail.com,Noida,Instagram_Ads,2025-12-01
+CUST0674,User_674,user674@gmail.com,,Google_Ads,2025-09-08
+CUST0675,User_675,user675@gmail.com,BLR,Google_Ads,2025-12-27
+CUST0676,User_676,user676@gmail.com,Delhi,Instagram_Ads,2026-02-06
+CUST0677,User_677,,Mumbai,Referral,2025-10-28
+CUST0678,User_678,user678@gmail.com,Noida,Organic,2025-08-26
+CUST0679,User_679,user679@gmail.com,,Referral,2026-03-21
+CUST0680,User_680,user680@gmail.com,Delhi,Google_Ads,2026-03-05
+CUST0681,User_681,user681@gmail.com,BLR,Organic,2026-03-07
+CUST0682,User_682,user682@gmail.com,mumbai,Organic,2026-05-01
+CUST0683,User_683,user683@gmail.com,new delhi,Google_Ads,2026-01-17
+CUST0684,User_684,user684@gmail.com,Mumbai,Instagram_Ads,2025-07-31
+CUST0685,User_685,user685@gmail.com,BLR,Instagram_Ads,2026-03-29
+CUST0686,User_686,user686@gmail.com,Mumbai,Instagram_Ads,2026-04-12
+CUST0687,User_687,user687@gmail.com,,Referral,2025-07-01
+CUST0688,User_688,user688@gmail.com,Bengaluru,Referral,2026-04-02
+CUST0689,User_689,user689@gmail.com,,Organic,2025-10-27
+CUST0690,User_690,user690@gmail.com,BLR,Organic,2025-08-09
+CUST0691,User_691,user691@gmail.com,DEL,Instagram_Ads,2025-10-20
+CUST0692,User_692,user692@gmail.com,Bengaluru,Instagram_Ads,2025-10-06
+CUST0693,User_693,user693@gmail.com,DEL,Referral,2026-05-13
+CUST0694,User_694,user694@gmail.com,Noida,Organic,2026-04-18
+CUST0695,User_695,user695@gmail.com,new delhi,Google_Ads,2026-04-21
+CUST0696,User_696,user696@gmail.com,Bengaluru,Google_Ads,2026-02-19
+CUST0697,User_697,user697@gmail.com,Delhi,Organic,2026-02-05
+CUST0698,User_698,user698@gmail.com,Bengaluru,Organic,2026-01-21
+CUST0699,User_699,user699@gmail.com,BLR,Instagram_Ads,2026-03-01
+CUST0700,User_700,user700@gmail.com,mumbai,Referral,2026-02-09
+CUST0701,User_701,user701@gmail.com,Noida,Referral,2026-03-08
+CUST0702,User_702,user702@gmail.com,Delhi,Organic,2026-05-16
+CUST0703,User_703,user703@gmail.com,Noida,Organic,2026-04-17
+CUST0704,User_704,user704@gmail.com,DEL,Google_Ads,2025-08-03
+CUST0705,User_705,,BLR,Instagram_Ads,2026-01-20
+CUST0706,User_706,user706@gmail.com,mumbai,Instagram_Ads,2026-05-19
+CUST0707,User_707,user707@gmail.com,Bengaluru,Referral,2025-10-19
+CUST0708,User_708,user708@gmail.com,DEL,Organic,2025-07-13
+CUST0709,User_709,user709@gmail.com,Mumbai,Google_Ads,2025-12-20
+CUST0710,User_710,user710@gmail.com,new delhi,Organic,2026-05-02
+CUST0711,User_711,user711@gmail.com,DEL,Instagram_Ads,2025-09-18
+CUST0712,User_712,user712@gmail.com,Delhi,Organic,2026-02-21
+CUST0713,User_713,user713@gmail.com,new delhi,Google_Ads,2026-05-23
+CUST0714,User_714,user714@gmail.com,new delhi,Instagram_Ads,2026-05-22
+CUST0715,User_715,user715@gmail.com,new delhi,Organic,2025-12-14
+CUST0716,User_716,user716@gmail.com,mumbai,Instagram_Ads,2025-11-08
+CUST0717,User_717,user717@gmail.com,DEL,Instagram_Ads,2025-12-13
+CUST0718,User_718,user718@gmail.com,Delhi,Instagram_Ads,2025-07-06
+CUST0719,User_719,user719@gmail.com,Mumbai,Instagram_Ads,2026-01-12
+CUST0720,User_720,user720@gmail.com,Noida,Instagram_Ads,2025-12-28
+CUST0721,User_721,user721@gmail.com,DEL,Organic,2025-07-15
+CUST0722,User_722,user722@gmail.com,Bengaluru,Google_Ads,2026-03-29
+CUST0723,User_723,user723@gmail.com,Mumbai,Referral,2025-11-09
+CUST0724,User_724,user724@gmail.com,,Referral,2026-04-27
+CUST0725,User_725,,mumbai,Instagram_Ads,2026-05-20
+CUST0726,User_726,user726@gmail.com,Mumbai,Google_Ads,2026-02-21
+CUST0727,User_727,user727@gmail.com,Mumbai,Google_Ads,2025-10-30
+CUST0728,User_728,user728@gmail.com,Noida,Organic,2025-12-15
+CUST0729,User_729,user729@gmail.com,Delhi,Referral,2026-02-26
+CUST0730,User_730,user730@gmail.com,BLR,Referral,2025-11-10
+CUST0731,User_731,user731@gmail.com,Noida,Organic,2026-03-07
+CUST0732,User_732,user732@gmail.com,Delhi,Referral,2025-06-09
+CUST0733,User_733,,Delhi,Google_Ads,2025-09-19
+CUST0734,User_734,user734@gmail.com,,Google_Ads,2026-02-15
+CUST0735,User_735,user735@gmail.com,new delhi,Instagram_Ads,2026-01-03
+CUST0736,User_736,user736@gmail.com,new delhi,Instagram_Ads,2025-10-21
+CUST0737,User_737,user737@gmail.com,BLR,Organic,2025-08-19
+CUST0738,User_738,user738@gmail.com,Mumbai,Organic,2025-11-06
+CUST0739,User_739,user739@gmail.com,BLR,Organic,2025-10-04
+CUST0740,User_740,user740@gmail.com,Delhi,Referral,2026-01-19
+CUST0741,User_741,user741@gmail.com,DEL,Organic,2026-05-08
+CUST0742,User_742,user742@gmail.com,Delhi,Instagram_Ads,2025-06-07
+CUST0743,User_743,user743@gmail.com,,Referral,2026-02-10
+CUST0744,User_744,user744@gmail.com,mumbai,Organic,2025-08-25
+CUST0745,User_745,user745@gmail.com,BLR,Referral,2025-06-16
+CUST0746,User_746,user746@gmail.com,new delhi,Google_Ads,2026-02-24
+CUST0747,User_747,user747@gmail.com,Delhi,Google_Ads,2026-01-20
+CUST0748,User_748,user748@gmail.com,DEL,Referral,2026-03-18
+CUST0749,User_749,user749@gmail.com,new delhi,Instagram_Ads,2025-07-23
+CUST0750,User_750,,Delhi,Instagram_Ads,2026-02-16
+CUST0751,User_751,user751@gmail.com,BLR,Instagram_Ads,2025-06-24
+CUST0752,User_752,user752@gmail.com,Delhi,Google_Ads,2025-08-31
+CUST0753,User_753,user753@gmail.com,BLR,Referral,2025-09-23
+CUST0754,User_754,user754@gmail.com,Bengaluru,Organic,2025-10-17
+CUST0755,User_755,user755@gmail.com,Delhi,Instagram_Ads,2026-02-13
+CUST0756,User_756,user756@gmail.com,Delhi,Google_Ads,2025-09-23
+CUST0757,User_757,user757@gmail.com,mumbai,Referral,2025-07-06
+CUST0758,User_758,user758@gmail.com,Noida,Organic,2025-11-15
+CUST0759,User_759,user759@gmail.com,mumbai,Instagram_Ads,2025-12-06
+CUST0760,User_760,user760@gmail.com,Noida,Instagram_Ads,2026-01-24
+CUST0761,User_761,user761@gmail.com,Mumbai,Instagram_Ads,2026-03-07
+CUST0762,User_762,user762@gmail.com,Delhi,Instagram_Ads,2025-06-04
+CUST0763,User_763,user763@gmail.com,Delhi,Referral,2026-03-05
+CUST0764,User_764,user764@gmail.com,BLR,Referral,2025-06-01
+CUST0765,User_765,user765@gmail.com,Mumbai,Google_Ads,2025-07-24
+CUST0766,User_766,user766@gmail.com,DEL,Referral,2026-02-07
+CUST0767,User_767,user767@gmail.com,Mumbai,Google_Ads,2025-07-18
+CUST0768,User_768,user768@gmail.com,Noida,Organic,2026-05-25
+CUST0769,User_769,user769@gmail.com,DEL,Google_Ads,2026-03-25
+CUST0770,User_770,user770@gmail.com,Delhi,Google_Ads,2025-07-09
+CUST0771,User_771,user771@gmail.com,Mumbai,Referral,2026-05-06
+CUST0772,User_772,user772@gmail.com,BLR,Referral,2025-10-12
+CUST0773,User_773,user773@gmail.com,Mumbai,Organic,2025-11-10
+CUST0774,User_774,user774@gmail.com,new delhi,Instagram_Ads,2025-09-12
+CUST0775,User_775,user775@gmail.com,Noida,Referral,2025-07-25
+CUST0776,User_776,user776@gmail.com,Bengaluru,Instagram_Ads,2025-12-26
+CUST0777,User_777,user777@gmail.com,mumbai,Organic,2026-01-18
+CUST0778,User_778,user778@gmail.com,mumbai,Organic,2025-07-17
+CUST0779,User_779,user779@gmail.com,Bengaluru,Instagram_Ads,2025-09-19
+CUST0780,User_780,user780@gmail.com,Bengaluru,Google_Ads,2025-07-17
+CUST0781,User_781,user781@gmail.com,mumbai,Referral,2026-02-18
+CUST0782,User_782,,BLR,Google_Ads,2025-08-29
+CUST0783,User_783,user783@gmail.com,Mumbai,Organic,2026-03-12
+CUST0784,User_784,user784@gmail.com,DEL,Organic,2026-01-23
+CUST0785,User_785,user785@gmail.com,Mumbai,Instagram_Ads,2025-06-07
+CUST0786,User_786,user786@gmail.com,Bengaluru,Organic,2025-09-10
+CUST0787,User_787,user787@gmail.com,new delhi,Organic,2026-03-26
+CUST0788,User_788,user788@gmail.com,Noida,Instagram_Ads,2025-07-04
+CUST0789,User_789,user789@gmail.com,Bengaluru,Organic,2025-07-18
+CUST0790,User_790,user790@gmail.com,Delhi,Instagram_Ads,2025-06-22
+CUST0791,User_791,user791@gmail.com,BLR,Google_Ads,2026-03-21
+CUST0792,User_792,user792@gmail.com,BLR,Instagram_Ads,2025-06-16
+CUST0793,User_793,user793@gmail.com,DEL,Referral,2025-11-29
+CUST0794,User_794,user794@gmail.com,DEL,Organic,2025-10-22
+CUST0795,User_795,user795@gmail.com,Mumbai,Referral,2026-04-11
+CUST0796,User_796,user796@gmail.com,,Google_Ads,2026-02-11
+CUST0797,User_797,user797@gmail.com,BLR,Instagram_Ads,2025-07-02
+CUST0798,User_798,user798@gmail.com,,Instagram_Ads,2026-01-01
+CUST0799,User_799,user799@gmail.com,,Organic,2026-04-19
+CUST0800,User_800,user800@gmail.com,Bengaluru,Google_Ads,2025-12-13
+CUST0801,User_801,user801@gmail.com,Bengaluru,Referral,2026-03-06
+CUST0802,User_802,user802@gmail.com,Delhi,Referral,2025-12-16
+CUST0803,User_803,user803@gmail.com,mumbai,Organic,2026-04-02
+CUST0804,User_804,user804@gmail.com,Mumbai,Instagram_Ads,2026-01-28
+CUST0805,User_805,user805@gmail.com,Mumbai,Referral,2025-07-22
+CUST0806,User_806,user806@gmail.com,Delhi,Instagram_Ads,2026-03-01
+CUST0807,User_807,user807@gmail.com,BLR,Referral,2026-03-22
+CUST0808,User_808,user808@gmail.com,Bengaluru,Referral,2025-08-28
+CUST0809,User_809,,Bengaluru,Instagram_Ads,2026-03-30
+CUST0810,User_810,user810@gmail.com,Noida,Referral,2026-03-16
+CUST0811,User_811,user811@gmail.com,new delhi,Organic,2025-08-29
+CUST0812,User_812,user812@gmail.com,Delhi,Google_Ads,2025-09-28
+CUST0813,User_813,user813@gmail.com,Mumbai,Instagram_Ads,2025-06-01
+CUST0814,User_814,user814@gmail.com,Bengaluru,Organic,2025-11-22
+CUST0815,User_815,user815@gmail.com,DEL,Organic,2025-06-12
+CUST0816,User_816,user816@gmail.com,new delhi,Referral,2026-02-25
+CUST0817,User_817,user817@gmail.com,BLR,Organic,2026-05-27
+CUST0818,User_818,user818@gmail.com,DEL,Instagram_Ads,2025-11-20
+CUST0819,User_819,user819@gmail.com,Noida,Referral,2026-01-10
+CUST0820,User_820,user820@gmail.com,,Referral,2025-08-29
+CUST0821,User_821,user821@gmail.com,DEL,Google_Ads,2025-09-23
+CUST0822,User_822,user822@gmail.com,mumbai,Instagram_Ads,2025-11-05
+CUST0823,User_823,user823@gmail.com,BLR,Organic,2025-08-30
+CUST0824,User_824,user824@gmail.com,Mumbai,Organic,2025-09-02
+CUST0825,User_825,user825@gmail.com,new delhi,Instagram_Ads,2026-02-10
+CUST0826,User_826,user826@gmail.com,DEL,Organic,2025-11-25
+CUST0827,User_827,user827@gmail.com,Bengaluru,Google_Ads,2026-05-10
+CUST0828,User_828,user828@gmail.com,Mumbai,Organic,2025-06-06
+CUST0829,User_829,user829@gmail.com,new delhi,Organic,2025-11-27
+CUST0830,User_830,user830@gmail.com,BLR,Instagram_Ads,2025-06-25
+CUST0831,User_831,user831@gmail.com,BLR,Referral,2025-12-29
+CUST0832,User_832,user832@gmail.com,Noida,Instagram_Ads,2026-03-07
+CUST0833,User_833,user833@gmail.com,Delhi,Referral,2025-08-23
+CUST0834,User_834,user834@gmail.com,new delhi,Organic,2025-06-11
+CUST0835,User_835,user835@gmail.com,BLR,Instagram_Ads,2025-11-23
+CUST0836,User_836,user836@gmail.com,new delhi,Referral,2025-07-09
+CUST0837,User_837,user837@gmail.com,Noida,Organic,2026-04-01
+CUST0838,User_838,user838@gmail.com,DEL,Google_Ads,2026-01-07
+CUST0839,User_839,user839@gmail.com,Bengaluru,Instagram_Ads,2025-08-20
+CUST0840,User_840,user840@gmail.com,,Referral,2025-09-06
+CUST0841,User_841,user841@gmail.com,Mumbai,Organic,2026-05-05
+CUST0842,User_842,user842@gmail.com,,Google_Ads,2025-06-26
+CUST0843,User_843,user843@gmail.com,Delhi,Google_Ads,2025-08-18
+CUST0844,User_844,user844@gmail.com,Noida,Instagram_Ads,2025-07-15
+CUST0845,User_845,,DEL,Referral,2025-07-20
+CUST0846,User_846,user846@gmail.com,new delhi,Referral,2025-07-12
+CUST0847,User_847,user847@gmail.com,mumbai,Organic,2025-12-21
+CUST0848,User_848,user848@gmail.com,DEL,Referral,2026-04-25
+CUST0849,User_849,user849@gmail.com,Noida,Organic,2025-12-13
+CUST0850,User_850,user850@gmail.com,mumbai,Instagram_Ads,2025-10-13
+CUST0851,User_851,user851@gmail.com,DEL,Organic,2025-10-16
+CUST0852,User_852,user852@gmail.com,,Google_Ads,2025-07-14
+CUST0853,User_853,user853@gmail.com,Delhi,Google_Ads,2026-03-29
+CUST0854,User_854,user854@gmail.com,,Google_Ads,2026-02-23
+CUST0855,User_855,user855@gmail.com,Noida,Referral,2026-03-21
+CUST0856,User_856,user856@gmail.com,Delhi,Instagram_Ads,2025-07-11
+CUST0857,User_857,user857@gmail.com,Noida,Instagram_Ads,2025-08-01
+CUST0858,User_858,user858@gmail.com,Mumbai,Instagram_Ads,2025-08-25
+CUST0859,User_859,user859@gmail.com,BLR,Instagram_Ads,2025-06-22
+CUST0860,User_860,user860@gmail.com,mumbai,Referral,2026-04-18
+CUST0861,User_861,user861@gmail.com,,Google_Ads,2025-07-05
+CUST0862,User_862,user862@gmail.com,mumbai,Google_Ads,2026-03-10
+CUST0863,User_863,user863@gmail.com,,Google_Ads,2025-06-07
+CUST0864,User_864,user864@gmail.com,DEL,Organic,2025-07-28
+CUST0865,User_865,user865@gmail.com,new delhi,Referral,2025-07-25
+CUST0866,User_866,user866@gmail.com,BLR,Referral,2026-03-02
+CUST0867,User_867,user867@gmail.com,Noida,Organic,2025-12-14
+CUST0868,User_868,user868@gmail.com,DEL,Google_Ads,2025-08-28
+CUST0869,User_869,user869@gmail.com,Bengaluru,Instagram_Ads,2025-06-20
+CUST0870,User_870,user870@gmail.com,mumbai,Referral,2025-06-26
+CUST0871,User_871,user871@gmail.com,mumbai,Referral,2025-06-11
+CUST0872,User_872,user872@gmail.com,new delhi,Instagram_Ads,2025-10-22
+CUST0873,User_873,user873@gmail.com,Noida,Referral,2025-08-08
+CUST0874,User_874,user874@gmail.com,new delhi,Instagram_Ads,2025-10-16
+CUST0875,User_875,user875@gmail.com,BLR,Google_Ads,2026-01-13
+CUST0876,User_876,user876@gmail.com,Delhi,Instagram_Ads,2026-02-20
+CUST0877,User_877,user877@gmail.com,,Google_Ads,2025-07-04
+CUST0878,User_878,user878@gmail.com,,Organic,2025-08-09
+CUST0879,User_879,user879@gmail.com,Mumbai,Organic,2025-08-28
+CUST0880,User_880,,Delhi,Referral,2025-10-06
+CUST0881,User_881,user881@gmail.com,Bengaluru,Google_Ads,2026-05-27
+CUST0882,User_882,user882@gmail.com,new delhi,Organic,2026-02-14
+CUST0883,User_883,user883@gmail.com,Noida,Instagram_Ads,2025-10-02
+CUST0884,User_884,user884@gmail.com,Bengaluru,Referral,2026-01-29
+CUST0885,User_885,user885@gmail.com,mumbai,Organic,2025-08-23
+CUST0886,User_886,,Delhi,Instagram_Ads,2025-10-24
+CUST0887,User_887,user887@gmail.com,Mumbai,Instagram_Ads,2026-03-20
+CUST0888,User_888,user888@gmail.com,Mumbai,Referral,2026-04-28
+CUST0889,User_889,user889@gmail.com,Delhi,Organic,2026-04-30
+CUST0890,User_890,user890@gmail.com,DEL,Organic,2026-01-29
+CUST0891,User_891,user891@gmail.com,mumbai,Referral,2025-09-23
+CUST0892,User_892,user892@gmail.com,Bengaluru,Google_Ads,2026-01-03
+CUST0893,User_893,user893@gmail.com,mumbai,Google_Ads,2025-10-08
+CUST0894,User_894,user894@gmail.com,,Referral,2026-03-27
+CUST0895,User_895,user895@gmail.com,mumbai,Referral,2026-03-15
+CUST0896,User_896,user896@gmail.com,new delhi,Referral,2026-05-17
+CUST0897,User_897,user897@gmail.com,mumbai,Referral,2025-10-20
+CUST0898,User_898,user898@gmail.com,mumbai,Instagram_Ads,2026-05-02
+CUST0899,User_899,user899@gmail.com,Mumbai,Organic,2025-08-16
+CUST0900,User_900,user900@gmail.com,Bengaluru,Instagram_Ads,2026-04-04
+CUST0901,User_901,user901@gmail.com,mumbai,Referral,2025-06-14
+CUST0902,User_902,user902@gmail.com,Delhi,Instagram_Ads,2026-01-01
+CUST0903,User_903,user903@gmail.com,Mumbai,Google_Ads,2025-11-23
+CUST0904,User_904,user904@gmail.com,mumbai,Instagram_Ads,2026-05-10
+CUST0905,User_905,user905@gmail.com,DEL,Referral,2026-05-03
+CUST0906,User_906,user906@gmail.com,mumbai,Instagram_Ads,2025-07-20
+CUST0907,User_907,user907@gmail.com,new delhi,Instagram_Ads,2026-05-15
+CUST0908,User_908,user908@gmail.com,mumbai,Google_Ads,2025-11-29
+CUST0909,User_909,user909@gmail.com,mumbai,Google_Ads,2025-11-17
+CUST0910,User_910,user910@gmail.com,new delhi,Google_Ads,2025-07-31
+CUST0911,User_911,user911@gmail.com,BLR,Referral,2025-09-08
+CUST0912,User_912,user912@gmail.com,DEL,Instagram_Ads,2025-12-29
+CUST0913,User_913,user913@gmail.com,Noida,Instagram_Ads,2025-09-11
+CUST0914,User_914,user914@gmail.com,DEL,Organic,2025-11-09
+CUST0915,User_915,user915@gmail.com,DEL,Referral,2026-02-05
+CUST0916,User_916,user916@gmail.com,Noida,Referral,2026-04-21
+CUST0917,User_917,user917@gmail.com,DEL,Instagram_Ads,2025-09-16
+CUST0918,User_918,user918@gmail.com,new delhi,Instagram_Ads,2026-02-06
+CUST0919,User_919,user919@gmail.com,BLR,Google_Ads,2026-04-11
+CUST0920,User_920,user920@gmail.com,BLR,Organic,2026-01-06
+CUST0921,User_921,user921@gmail.com,Bengaluru,Organic,2025-06-20
+CUST0922,User_922,user922@gmail.com,,Instagram_Ads,2025-11-12
+CUST0923,User_923,user923@gmail.com,Mumbai,Instagram_Ads,2025-06-10
+CUST0924,User_924,user924@gmail.com,mumbai,Instagram_Ads,2026-05-22
+CUST0925,User_925,user925@gmail.com,mumbai,Instagram_Ads,2025-07-23
+CUST0926,User_926,user926@gmail.com,mumbai,Referral,2025-07-04
+CUST0927,User_927,user927@gmail.com,,Referral,2026-01-20
+CUST0928,User_928,user928@gmail.com,DEL,Referral,2026-01-09
+CUST0929,User_929,user929@gmail.com,Mumbai,Instagram_Ads,2026-02-06
+CUST0930,User_930,,Mumbai,Instagram_Ads,2025-12-24
+CUST0931,User_931,user931@gmail.com,,Instagram_Ads,2025-09-17
+CUST0932,User_932,user932@gmail.com,Delhi,Google_Ads,2025-08-03
+CUST0933,User_933,user933@gmail.com,,Organic,2026-04-24
+CUST0934,User_934,user934@gmail.com,new delhi,Organic,2026-04-01
+CUST0935,User_935,user935@gmail.com,BLR,Google_Ads,2025-06-25
+CUST0936,User_936,user936@gmail.com,mumbai,Google_Ads,2025-12-12
+CUST0937,User_937,user937@gmail.com,Delhi,Referral,2026-05-26
+CUST0938,User_938,user938@gmail.com,,Referral,2026-01-02
+CUST0939,User_939,user939@gmail.com,DEL,Google_Ads,2026-04-15
+CUST0940,User_940,user940@gmail.com,new delhi,Referral,2025-07-24
+CUST0941,User_941,user941@gmail.com,Noida,Instagram_Ads,2025-07-29
+CUST0942,User_942,user942@gmail.com,mumbai,Instagram_Ads,2026-04-08
+CUST0943,User_943,user943@gmail.com,mumbai,Instagram_Ads,2025-12-01
+CUST0944,User_944,user944@gmail.com,Mumbai,Google_Ads,2025-06-21
+CUST0945,User_945,user945@gmail.com,Delhi,Organic,2025-11-17
+CUST0946,User_946,user946@gmail.com,Noida,Instagram_Ads,2025-07-27
+CUST0947,User_947,user947@gmail.com,new delhi,Organic,2025-07-17
+CUST0948,User_948,user948@gmail.com,Noida,Referral,2025-10-10
+CUST0949,User_949,user949@gmail.com,new delhi,Instagram_Ads,2025-10-14
+CUST0950,User_950,user950@gmail.com,Bengaluru,Referral,2025-06-21
+CUST0951,User_951,user951@gmail.com,new delhi,Organic,2026-01-05
+CUST0952,User_952,user952@gmail.com,DEL,Referral,2025-06-05
+CUST0953,User_953,user953@gmail.com,mumbai,Organic,2025-12-01
+CUST0954,User_954,user954@gmail.com,DEL,Organic,2025-12-08
+CUST0955,User_955,user955@gmail.com,Noida,Referral,2025-12-23
+CUST0956,User_956,user956@gmail.com,Noida,Google_Ads,2025-12-15
+CUST0957,User_957,user957@gmail.com,DEL,Organic,2026-04-29
+CUST0958,User_958,user958@gmail.com,Delhi,Instagram_Ads,2025-08-07
+CUST0959,User_959,user959@gmail.com,Noida,Google_Ads,2025-07-24
+CUST0960,User_960,user960@gmail.com,Bengaluru,Organic,2025-09-01
+CUST0961,User_961,user961@gmail.com,DEL,Google_Ads,2026-05-17
+CUST0962,User_962,user962@gmail.com,BLR,Google_Ads,2026-02-05
+CUST0963,User_963,user963@gmail.com,Bengaluru,Organic,2025-06-24
+CUST0964,User_964,user964@gmail.com,,Instagram_Ads,2026-05-27
+CUST0965,User_965,user965@gmail.com,,Organic,2026-05-09
+CUST0966,User_966,user966@gmail.com,Mumbai,Google_Ads,2026-01-08
+CUST0967,User_967,user967@gmail.com,BLR,Instagram_Ads,2025-11-25
+CUST0968,User_968,user968@gmail.com,Delhi,Organic,2026-03-13
+CUST0969,User_969,user969@gmail.com,,Google_Ads,2026-04-26
+CUST0970,User_970,user970@gmail.com,new delhi,Google_Ads,2026-02-09
+CUST0971,User_971,user971@gmail.com,mumbai,Organic,2025-11-12
+CUST0972,User_972,user972@gmail.com,BLR,Google_Ads,2026-02-15
+CUST0973,User_973,user973@gmail.com,Noida,Google_Ads,2025-09-29
+CUST0974,User_974,user974@gmail.com,Noida,Referral,2025-07-16
+CUST0975,User_975,user975@gmail.com,Delhi,Organic,2025-07-31
+CUST0976,User_976,user976@gmail.com,,Organic,2025-12-24
+CUST0977,User_977,user977@gmail.com,mumbai,Instagram_Ads,2025-07-17
+CUST0978,User_978,user978@gmail.com,Bengaluru,Referral,2026-05-02
+CUST0979,User_979,user979@gmail.com,Noida,Referral,2025-06-28
+CUST0980,User_980,user980@gmail.com,Noida,Referral,2026-03-14
+CUST0981,User_981,user981@gmail.com,Mumbai,Organic,2026-01-18
+CUST0982,User_982,user982@gmail.com,mumbai,Referral,2025-11-22
+CUST0983,User_983,user983@gmail.com,DEL,Google_Ads,2026-05-26
+CUST0984,User_984,user984@gmail.com,BLR,Organic,2025-08-11
+CUST0985,User_985,user985@gmail.com,Mumbai,Organic,2025-10-09
+CUST0986,User_986,user986@gmail.com,Mumbai,Referral,2025-12-19
+CUST0987,User_987,user987@gmail.com,Delhi,Organic,2025-07-26
+CUST0988,User_988,user988@gmail.com,,Instagram_Ads,2026-01-17
+CUST0989,User_989,,Delhi,Google_Ads,2026-02-11
+CUST0990,User_990,user990@gmail.com,,Instagram_Ads,2026-03-27
+CUST0991,User_991,user991@gmail.com,DEL,Organic,2026-05-21
+CUST0992,User_992,user992@gmail.com,Bengaluru,Google_Ads,2025-12-16
+CUST0993,User_993,user993@gmail.com,Mumbai,Referral,2026-01-01
+CUST0994,User_994,user994@gmail.com,mumbai,Google_Ads,2025-12-21
+CUST0995,User_995,user995@gmail.com,,Referral,2025-08-08
+CUST0996,User_996,user996@gmail.com,Bengaluru,Instagram_Ads,2026-05-26
+CUST0997,User_997,user997@gmail.com,mumbai,Referral,2025-09-11
+CUST0998,User_998,user998@gmail.com,DEL,Referral,2026-05-11
+CUST0999,User_999,user999@gmail.com,,Google_Ads,2025-07-30
+CUST1000,User_1000,user1000@gmail.com,BLR,Referral,2026-03-26
+CUST0878,User_878,user878@gmail.com,,Organic,2025-08-09
+CUST0423,User_423,user423@gmail.com,Noida,Instagram_Ads,2025-10-13
+CUST0013,User_13,user13@gmail.com,Mumbai,Referral,2026-05-27
+CUST0107,User_107,user107@gmail.com,BLR,Referral,2026-05-08
+CUST0381,User_381,user381@gmail.com,Delhi,Referral,2025-07-12
+CUST0054,User_54,user54@gmail.com,mumbai,Google_Ads,2025-08-11
+CUST0057,User_57,user57@gmail.com,Mumbai,Instagram_Ads,2025-07-18
+CUST0267,User_267,user267@gmail.com,BLR,Organic,2026-05-25
+CUST0786,User_786,user786@gmail.com,Bengaluru,Organic,2025-09-10
+CUST0984,User_984,user984@gmail.com,BLR,Organic,2025-08-11
+CUST0684,User_684,user684@gmail.com,Mumbai,Instagram_Ads,2025-07-31
+CUST0147,User_147,user147@gmail.com,new delhi,Instagram_Ads,2026-04-07
+CUST0063,User_63,user63@gmail.com,Delhi,Referral,2026-03-24
+CUST0785,User_785,user785@gmail.com,Mumbai,Instagram_Ads,2025-06-07
+CUST0205,User_205,,new delhi,Referral,2026-03-09
+CUST0542,User_542,user542@gmail.com,BLR,Referral,2025-08-09
+CUST0359,User_359,user359@gmail.com,new delhi,Referral,2026-04-01
+CUST0453,User_453,user453@gmail.com,DEL,Referral,2025-11-24
+CUST0617,User_617,user617@gmail.com,Noida,Referral,2025-06-03
+CUST0676,User_676,user676@gmail.com,Delhi,Instagram_Ads,2026-02-06
+CUST0562,User_562,user562@gmail.com,,Google_Ads,2025-12-10
+CUST0225,User_225,user225@gmail.com,BLR,Google_Ads,2025-11-10
+CUST0648,User_648,user648@gmail.com,Noida,Instagram_Ads,2026-01-15
+CUST0389,User_389,user389@gmail.com,Mumbai,Instagram_Ads,2026-04-20
+CUST0511,User_511,,new delhi,Referral,2025-06-20
+CUST0797,User_797,user797@gmail.com,BLR,Instagram_Ads,2025-07-02
+CUST0697,User_697,user697@gmail.com,Delhi,Organic,2026-02-05
+CUST0693,User_693,user693@gmail.com,DEL,Referral,2026-05-13
+CUST0047,User_47,user47@gmail.com,mumbai,Google_Ads,2025-07-07
+CUST0382,User_382,user382@gmail.com,Bengaluru,Instagram_Ads,2025-07-21
+CUST0417,User_417,user417@gmail.com,Delhi,Instagram_Ads,2025-12-14
+CUST0789,User_789,user789@gmail.com,Bengaluru,Organic,2025-07-18
+CUST0686,User_686,user686@gmail.com,Mumbai,Instagram_Ads,2026-04-12
+CUST0966,User_966,user966@gmail.com,Mumbai,Google_Ads,2026-01-08
+CUST0054,User_54,user54@gmail.com,mumbai,Google_Ads,2025-08-11
