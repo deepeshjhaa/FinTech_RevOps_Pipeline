@@ -4,7 +4,7 @@ An end-to-end **Order-to-Settlement ETL pipeline**, **MySQL reconciliation layer
 
 ![FinTech RevOps & Reconciliation Monitor Dashboard](assets/dashboard.png)
 
-> **Note:** Export your final Power BI report as `assets/dashboard.png` so the preview renders above on GitHub. The interactive `.pbix` file is included under `Powerbi/RevOps_Dashboard.pbix`.
+
 
 ---
 
